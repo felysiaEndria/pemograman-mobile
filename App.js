@@ -8,29 +8,27 @@ import Home from './Home';
 import Gallery from './Gallery';
 import About from './About';
 
-// Tab navigation: pola sama seperti StackNavigator / DrawerNavigator di modul,
-// yaitu object yang berisi daftar screen.
 const TabNavigator = createBottomTabNavigator({
   screens: {
     Home: {
       screen: Home,
       options: {
-        title: 'Home',
-        tabBarIcon: () => <Text style={{ fontSize: 20 }}>🏠</Text>,
+        title: 'Inventory',
+        tabBarIcon: () => <Text style={{ fontSize: 20 }}>📦</Text>,
       },
     },
-    Gallery: {
+    Manage: {
       screen: Gallery,
       options: {
-        title: 'Gallery',
-        tabBarIcon: () => <Text style={{ fontSize: 20 }}>🖼️</Text>,
+        title: 'Kelola',
+        tabBarIcon: () => <Text style={{ fontSize: 20 }}>➕</Text>,
       },
     },
     About: {
       screen: About,
       options: {
-        title: 'About',
-        tabBarIcon: () => <Text style={{ fontSize: 20 }}>ℹ️</Text>,
+        title: 'Pengaturan',
+        tabBarIcon: () => <Text style={{ fontSize: 20 }}>⚙️</Text>,
       },
     },
   },
